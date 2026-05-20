@@ -101,7 +101,7 @@ const Home = () => {
             className="rounded-full bg-teal-600 px-10 py-3 text-white shadow-lg transition hover:bg-teal-700"
             onClick={() =>
               (window.location.href =
-                "https://housekeeping-main-unit.webpunagaya.com")
+                "https://housekeeping-mainunit.webpunagaya.com")
             }
           >
             Masuk ke Daily Task Monitoring
@@ -111,7 +111,8 @@ const Home = () => {
 
       {/* ===== FOOTER ===== */}
       <footer className="border-t bg-white py-6 text-center text-sm text-slate-500">
-        © {new Date().getFullYear()} PRO-TRACK • Monitoring Operasional PLTU
+        © {new Date().getFullYear()} PRO-TRACK • Monitoring Operasional Main
+        Unit PLTU
       </footer>
     </div>
   );
