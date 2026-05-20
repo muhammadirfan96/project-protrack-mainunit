@@ -1,7 +1,9 @@
 import AutoScrollImages from "../components/AutoScrollImage.jsx";
 
-const cahImages = ["/cah_1.jpeg", "/cah_2.jpeg", "/cah_3.jpeg"];
-const wtpImages = ["/wtp_1.jpeg", "/wtp_2.jpeg", "/wtp_3.jpeg"];
+const boilerImages = ["/boiler_1.jpeg", "/boiler_2.jpeg", "/boiler_3.jpeg"];
+const turbineImages = ["/turbine_1.jpeg", "/turbine_2.jpeg", "/turbine_3.jpeg"];
+const albaImages = ["/alba_1.jpeg", "/alba_2.jpeg", "/alba_3.jpeg"];
+const pltgImages = ["/pltg_1.jpeg", "/pltg_2.jpeg", "/pltg_3.jpeg"];
 
 const Home = () => {
   return (
@@ -13,28 +15,80 @@ const Home = () => {
           Sistem Monitoring Tugas Operasional Harian dan Tracking Peralatan
           <br />
           <span className="font-semibold text-teal-600">
-            Coal Ash Handling (CAH) & Water Treatment Plant (WTP)
+            Main Unit (Boiler, Turbine, ALBA, PLTG)
           </span>
         </p>
       </section>
 
-      {/* ===== CAH SECTION ===== */}
+      {/* ===== BOILER SECTION ===== */}
       <section className="py-16">
         <div className="mx-auto max-w-6xl px-8">
-          <h2 className="text-2xl font-bold text-teal-700">
-            Aktivitas Coal Ash Handling
-          </h2>
+          <h2 className="text-2xl font-bold text-teal-700">Aktivitas Boiler</h2>
           <p className="mt-2 max-w-3xl text-slate-600">
-            Dokumentasi aktivitas operasional dan pemeliharaan sistem Coal Ash
-            Handling yang mendukung keandalan unit pembangkit, pengendalian abu
-            hasil pembakaran, serta kepatuhan terhadap aspek K3 dan lingkungan.
+            Dokumentasi operasional dan pemeliharaan boiler untuk menjamin
+            efisiensi pembakaran, keandalan sistem uap, serta keselamatan kerja.
           </p>
-
           <div className="relative mt-8 overflow-hidden">
             <AutoScrollImages
-              images={cahImages}
-              speed={0.2} // ✅ SUPER SLOW
+              images={boilerImages}
+              speed={0.2}
               direction="left"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ===== TURBINE SECTION ===== */}
+      <section className="py-16">
+        <div className="mx-auto max-w-6xl px-8">
+          <h2 className="text-2xl font-bold text-slate-800">
+            Aktivitas Turbine
+          </h2>
+          <p className="mt-2 max-w-3xl text-slate-600">
+            Pemeliharaan dan monitoring turbin untuk memastikan konversi energi
+            uap menjadi energi mekanik berjalan optimal dan aman.
+          </p>
+          <div className="relative mt-8 overflow-hidden">
+            <AutoScrollImages
+              images={turbineImages}
+              speed={0.25}
+              direction="right"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ===== ALBA SECTION ===== */}
+      <section className="py-16">
+        <div className="mx-auto max-w-6xl px-8">
+          <h2 className="text-2xl font-bold text-teal-700">Aktivitas ALBA</h2>
+          <p className="mt-2 max-w-3xl text-slate-600">
+            Aktivitas sistem ALBA dalam mendukung pengendalian Aux System dan
+            pemeliharaan lingkungan sesuai standar K3 dan regulasi.
+          </p>
+          <div className="relative mt-8 overflow-hidden">
+            <AutoScrollImages
+              images={albaImages}
+              speed={0.2}
+              direction="left"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ===== PLTG SECTION ===== */}
+      <section className="py-16">
+        <div className="mx-auto max-w-6xl px-8">
+          <h2 className="text-2xl font-bold text-slate-800">Aktivitas PLTG</h2>
+          <p className="mt-2 max-w-3xl text-slate-600">
+            Dokumentasi operasional Pembangkit Listrik Tenaga Gas (PLTG) untuk
+            mendukung fleksibilitas pasokan energi dan keandalan sistem.
+          </p>
+          <div className="relative mt-8 overflow-hidden">
+            <AutoScrollImages
+              images={pltgImages}
+              speed={0.25}
+              direction="right"
             />
           </div>
         </div>
@@ -47,33 +101,11 @@ const Home = () => {
             className="rounded-full bg-teal-600 px-10 py-3 text-white shadow-lg transition hover:bg-teal-700"
             onClick={() =>
               (window.location.href =
-                "http://housekeeping-main-unit.webpunagaya.com")
+                "https://housekeeping-main-unit.webpunagaya.com")
             }
           >
             Masuk ke Daily Task Monitoring
           </button>
-        </div>
-      </section>
-
-      {/* ===== WTP SECTION ===== */}
-      <section className="py-16">
-        <div className="mx-auto max-w-6xl px-8">
-          <h2 className="text-2xl font-bold text-slate-800">
-            Aktivitas Water Treatment Plant
-          </h2>
-          <p className="mt-2 max-w-3xl text-slate-600">
-            Rangkaian kegiatan pengolahan air meliputi pretreatment,
-            demineralisasi, dan pengendalian kualitas air untuk menjamin
-            keandalan sistem boiler serta kontinuitas operasi pembangkit.
-          </p>
-
-          <div className="relative mt-8 overflow-hidden">
-            <AutoScrollImages
-              images={wtpImages}
-              speed={0.25} // ✅ SUPER SLOW
-              direction="right"
-            />
-          </div>
         </div>
       </section>
 
