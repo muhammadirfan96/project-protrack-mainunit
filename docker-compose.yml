@@ -1,13 +1,13 @@
 version: "3.8"
 
 services:
-  protrack:
+  protrack-mainunit:
     build: .
-    container_name: protrack
+    container_name: protrack-mainunit
     environment:
-      - VIRTUAL_HOST=protrack.webpunagaya.com
+      - VIRTUAL_HOST=protrack-mainunit.webpunagaya.com
       - VIRTUAL_PORT=4173
-      - LETSENCRYPT_HOST=protrack.webpunagaya.com
+      - LETSENCRYPT_HOST=protrack-mainunit.webpunagaya.com
       - LETSENCRYPT_EMAIL=muhammadirfan187@outlook.com
     expose:
       - "4173"
